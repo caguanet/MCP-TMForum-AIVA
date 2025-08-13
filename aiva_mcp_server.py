@@ -27,14 +27,14 @@ logging.basicConfig(
     ],
 )
 
-logger = logging.getLogger("aiva-mcp")
+logger = logging.getLogger("tmforum-assistant-mcp")
 logger.info("AIVA MCP Server")
 
 # ---------------------------------------------------------------------------------------------
 # MCP server code
 
 # Initialize FastMCP server
-mcp = FastMCP("aiva")
+mcp = FastMCP("tmforum-assistant")
 
 
 # Resources

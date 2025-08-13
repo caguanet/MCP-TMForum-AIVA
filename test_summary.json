@@ -1,0 +1,37 @@
+{
+  "total_tests": 5,
+  "successful_tests": 0,
+  "failed_tests": 5,
+  "results": [
+    {
+      "test_name": "ODF Overview",
+      "query": "Describe ODF (Open Digital Framework) and its key components",
+      "success": false,
+      "error": "No response from AIVA"
+    },
+    {
+      "test_name": "API Catalog",
+      "query": "List all the TMF Open-APIs organized by category",
+      "success": false,
+      "error": "No response from AIVA"
+    },
+    {
+      "test_name": "Product Catalog API",
+      "query": "What are the key features and capabilities of TMF620 Product Catalog Management API?",
+      "success": false,
+      "error": "No response from AIVA"
+    },
+    {
+      "test_name": "Implementation Guide",
+      "query": "Can you give me the code for Product catalogue management version 4? use swagger gen tool and generate for python-flask",
+      "success": false,
+      "error": "No response from AIVA"
+    },
+    {
+      "test_name": "Best Practices",
+      "query": "What are the best practices for implementing TM Forum APIs in a microservices architecture?",
+      "success": false,
+      "error": "No response from AIVA"
+    }
+  ]
+}

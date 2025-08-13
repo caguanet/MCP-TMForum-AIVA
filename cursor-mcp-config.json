@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "tmforum-assistant": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "C:/ETB/MCP-TMForum-AIVA",
+        "run",
+        "python",
+        "aiva_mcp_server.py"
+      ]
+    }
+  }
+}
